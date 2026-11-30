@@ -31,7 +31,7 @@
   "outputPad": 1,
   "autocompleteMaxVisible": 8,
   "tuiMode": "fullscreen",
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.6.0",
   "packages": [
     "npm:pi-hermes-memory",
     "npm:@juicesharp/rpiv-ask-user-question",
@@ -51,8 +51,8 @@
     "~/.hindsight/coding-agents/dist/pi.js"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.60.1",
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0",
-    "{\"source\":\"npm:pi-advisor-flow\",\"scope\":\"user\"}": "0.15.0"
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.60.3",
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.2.0",
+    "{\"source\":\"npm:pi-advisor-flow\",\"scope\":\"user\"}": "0.17.0"
   }
 }

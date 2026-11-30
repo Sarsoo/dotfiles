@@ -40,6 +40,8 @@ export BAT_THEME='Catppuccin Frappe'
 command -v eza >/dev/null 2>&1 && alias ls='eza --group-directories-first --icons=auto --color=auto'
 command -v eza >/dev/null 2>&1 && alias lt='eza --tree --level=2 --icons=auto'
 
+command -v firecrawl >/dev/null 2>&1 && alias fcl='firecrawl --api-url https://firecrawl.lab.sarsoo.xyz'
+
 ##
 # util
 ##
@@ -87,7 +89,7 @@ alias hr='herdr'
 export POWERLINE_NERD_FONTS=1
 
 alias lg='lazygit'
-alias ad='npx @firecrawl/anydoc'
+alias ad='npx @firecrawl/anydoc --ocr hosted --api-url https://firecrawl.lab.sarsoo.xyz'
 
 ################
 # FUNCs

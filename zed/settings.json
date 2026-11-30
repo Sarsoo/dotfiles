@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "suggest_extensions": false,
   "diff_view_style": "split",
   "scrollbar": {
     "axes": {
@@ -50,11 +51,8 @@
   },
   "colorize_brackets": true,
   "agent_servers": {
-    "opencode-v2": {
-      "default_config_options": {
-        "mode": "plan"
-      },
-      "type": "registry"
+    "opencode": {
+      "type": "registry",
     },
     "pi-acp": {
       "favorite_config_option_values": {
@@ -172,6 +170,9 @@
   "document_folding_ranges": "on",
   "semantic_tokens": "combined",
   "git": {
+    "auto_fetch": {
+      "enabled": true,
+    },
     "diff_base": "head",
     "file_diff": {
       "show_full_file": false,
@@ -213,6 +214,9 @@
         },
         {
           "paths": ["/home/admin_ajp/dev/Sinara-DevOps-Analyst"],
+        },
+        {
+          "paths": ["/home/admin_ajp/iac/landing-page"],
         },
         {
           "paths": [
@@ -263,6 +267,7 @@
             "/home/admin_ajp/iac/aws-sandbox",
             "/home/admin_ajp/iac/aws-secops",
             "/home/admin_ajp/iac/aws-terraform",
+            "/home/admin_ajp/iac/aws-consolidated",
           ],
         },
         {
