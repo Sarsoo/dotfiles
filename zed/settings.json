@@ -323,7 +323,7 @@
       "nickname": "annex",
     },
   ],
-  "disable_ai": false,
+  "disable_ai": true,
   "terminal": {
     "cursor_shape": "bar",
     "font_family": "JetBrainsMono NF",
