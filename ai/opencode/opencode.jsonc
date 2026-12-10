@@ -135,6 +135,7 @@
     "websearch": "ask",
     "webfetch": "ask",
     "todowrite *": "allow",
+    "question": "allow",
     "bash": {
       "*": "ask",
       "ls *": "allow",
@@ -232,54 +233,6 @@
         },
         "codemode": false,
       },
-      // "kubernetes": {
-      //   "type": "local",
-      //   "command": [
-      //     "npx",
-      //     "-y",
-      //     "kubernetes-mcp-server@latest",
-      //     "--config",
-      //     "~/.mcp/kube.toml",
-      //   ],
-      // },
-      // "terraform": {
-      //   "type": "local",
-      //   "command": [
-      //     "docker",
-      //     "run",
-      //     "-i",
-      //     "--rm",
-      //     "hashicorp/terraform-mcp-server:1.0.0",
-      //   ],
-      //   "enabled": true,
-      // },
-      // "aws": {
-      //   "type": "local",
-      //   "command": [
-      //     "uvx",
-      //     "mcp-proxy-for-aws==1.6.2",
-      //     "https://aws-mcp.eu-central-1.api.aws/mcp",
-      //     "--region",
-      //     "eu-west-2",
-      //     // "--read-only",
-      //     "--metadata",
-      //     "AWS_REGION=eu-west-2",
-      //   ],
-      //   "enabled": true,
-      //   "environment": {
-      //     "AWS_MCP_PROXY_PROFILES": "sinara_ttm_dev_readonly sinara_ttm_mirror_readonly sinara_tlc_demo_readonly sinara_sandbox_readonly sinara_terraform_readonly sinara_artifacts_readonly sinara_tlc_terraform_readonly sinara_tlc_artifacts_readonly sinara_tlc_artillery_readonly sinara_identity_readonly sinara_observability_readonly sinara_dns_readonly sinara_organisation_readonly sinara_eng_llm_readonly sinara_artifacts_readonly sinara_tlc_artifacts_readonly sinara_ipam_readonly sinara_audit_readonly sinara_cloudwatch_readonly sinara_remoteaccess_readonly sinara_secops_readonly sinara_backup_readonly",
-      //     "AWS_REGION": "eu-west-2",
-      //   },
-      // },
-      // "grafana": {
-      //   "type": "local",
-      //   "command": ["mcp-grafana"],
-      //   "enabled": true,
-      //   "environment": {
-      //     "GRAFANA_URL": "https://grafana.techops.sinara.cloud",
-      //     "GRAFANA_SERVICE_ACCOUNT_TOKEN": "eu-west-2",
-      //   },
-      // },
     },
   },
   "share": "disabled",
