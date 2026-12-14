@@ -236,5 +236,10 @@
     },
   },
   "share": "disabled",
-  "plugins": ["{env:HOME}/.hindsight/coding-agents"],
+  "plugins": [
+    "{env:HOME}/.hindsight/coding-agents"
+  ],
+  "experimental": {
+    "mcp_apps": true
+  },
 }

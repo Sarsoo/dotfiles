@@ -5,3 +5,5 @@ _comp_options+=(globdots)
 . "$HOME/.sarc"
 
 command -v starship >/dev/null 2>&1 &&  eval "$(starship init zsh)"
+
+command -v fzf >/dev/null 2>&1 && source <(fzf --zsh)

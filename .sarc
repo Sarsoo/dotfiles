@@ -34,13 +34,18 @@ alias opencode='oc'
 alias pi='pibox'
 
 command -v nvim >/dev/null 2>&1 && alias vim='nvim'
+
 command -v batcat >/dev/null 2>&1 && alias bat='batcat' && alias cat='batcat'
 command -v bat >/dev/null 2>&1 && alias cat='bat'
 export BAT_THEME='Catppuccin Frappe'
+
 command -v eza >/dev/null 2>&1 && alias ls='eza --group-directories-first --icons=auto --color=auto'
 command -v eza >/dev/null 2>&1 && alias lt='eza --tree --level=2 --icons=auto'
 
 command -v firecrawl >/dev/null 2>&1 && alias fcl='firecrawl --api-url https://firecrawl.lab.sarsoo.xyz'
+
+# Open in a popup if on tmux or Zellij, otherwise use --height mode
+export FZF_DEFAULT_OPTS='--height 60% --popup center,60% --layout reverse --border top --style full'
 
 ##
 # util
