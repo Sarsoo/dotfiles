@@ -5,9 +5,7 @@
   "defaultThinkingLevel": "low",
   "enableInstallTelemetry": false,
   "enableAnalytics": false,
-  "defaultTools": [
-    "+codemode"
-  ],
+  "defaultTools": ["+codemode"],
   "compaction": {
     "enabled": true,
     "reserveTokens": 16384,
@@ -26,33 +24,23 @@
   "theme": "catppuccin-frappe",
   "quietStartup": true,
   "hideThinkingBlock": false,
-  "showCacheMissNotices": true,
   "editorPaddingX": 0,
   "outputPad": 1,
   "autocompleteMaxVisible": 8,
   "tuiMode": "fullscreen",
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
-    "npm:pi-hermes-memory",
     "npm:@juicesharp/rpiv-ask-user-question",
-    "npm:@narumitw/pi-plan-mode",
-    "npm:@gotgenes/pi-permission-system",
-    "npm:pi-advisor-flow"
+    "npm:@gotgenes/pi-permission-system"
   ],
-  "powerline": {
-    "preset": "default",
-    "placement": "above",
-    "welcome": true,
-    "git": {
-      "hostIcon": true
-    }
-  },
-  "extensions": [
-    "~/.hindsight/coding-agents/dist/pi.js"
-  ],
+  "extensions": ["~/.hindsight/coding-agents/dist/pi.js"],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.60.3",
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.2.0",
-    "{\"source\":\"npm:pi-advisor-flow\",\"scope\":\"user\"}": "0.17.0"
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "53.0.0"
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
   }
 }
