@@ -6,6 +6,7 @@
   "pageTriggerType": "cron",
   "pageTriggerCron": "H H * * H",
   "reflectBudget": "low",
+  "autoInject": "thoughts",
   "pages": {
     "Component map": false,
     "Core concepts": false,
