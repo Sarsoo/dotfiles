@@ -197,7 +197,25 @@
           "paths": ["/home/aj/dev"],
         },
         {
+          "paths": [
+            "/home/aj/dev/csharp/carnitas",
+            "/home/aj/dev/csharp/terraform",
+            "/home/aj/dev/csharp/terraformdotnet",
+            "/home/aj/dev/csharp/tfm",
+          ],
+        },
+        {
           "paths": ["/home/aj/iac"],
+        },
+      ],
+    },
+    {
+      "host": "herm",
+      "username": "hermes",
+      "args": [],
+      "projects": [
+        {
+          "paths": ["/home/hermes/.hermes"],
         },
       ],
     },

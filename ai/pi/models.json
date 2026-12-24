@@ -85,7 +85,7 @@
       },
       "models": [
         {
-          "id": "claude-opus-5-5",
+          "id": "claude-opus-5-6",
           "name": "Opus",
           "reasoning": true,
           "input": ["text"],
@@ -99,7 +99,7 @@
           }
         },
         {
-          "id": "claude-sonnet-5-5",
+          "id": "claude-sonnet-5-6",
           "name": "Sonnet",
           "reasoning": true,
           "input": ["text"],
@@ -133,7 +133,7 @@
       },
       "models": [
         {
-          "id": "anthropic.claude-opus-5-5",
+          "id": "anthropic.claude-opus-5-6",
           "name": "Claude Opus",
           "reasoning": true,
           "input": ["text"],
@@ -147,7 +147,7 @@
           }
         },
         {
-          "id": "anthropic.claude-sonnet-5-5",
+          "id": "anthropic.claude-sonnet-5-6",
           "name": "Claude Sonnet",
           "reasoning": true,
           "input": ["text"],

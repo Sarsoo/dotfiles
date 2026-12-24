@@ -1,12 +1,11 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "openai/dev",
+  "model": "bifrost/dev",
   "default_agent": "plan",
   "formatter": true,
   "providers": {
-    "openai": {
-      "name": "openai.sarsoo",
-      "package": "@opencode/ai/providers/openai-compatible",
+    "bifrost": {
+      "name": "sarsoo.ai",
       "settings": {
         "baseURL": "https://bifrost.lab.sarsoo.xyz/openai",
         "includeUsage": true,
@@ -15,9 +14,6 @@
         "tiny": {
           "modelID": "tiny",
           "name": "Tiny",
-          "capabilities": {
-            "tools": false,
-          },
         },
         // DEEPSEEK
         "dev": {
@@ -32,98 +28,17 @@
             "context": 1000000,
             "output": 384000,
           },
-          "cost": {
-            "input": 0.3,
-            "output": 1.2,
-            "cache": {
-              "read": 0.006,
-            },
-          },
-        },
-        // OPENAI
-        "gpt-flash": {
-          "name": "GPT-Flash",
-          "capabilities": {
-            "tools": true,
-          },
-          "limit": {
-            "context": 1000000,
-            "output": 128000,
-          },
-          "cost": {
-            "input": 0.1,
-            "output": 0.5,
-            "cache": {
-              "read": 0.01,
-              "write": 0.125,
-            },
-          },
-        },
-        "gpt-medium": {
-          "name": "GPT-Medium",
-          "capabilities": {
-            "tools": true,
-          },
-          "limit": {
-            "context": 1000000,
-            "output": 128000,
-          },
-          "cost": {
-            "input": 2.0,
-            "output": 10.0,
-            "cache": {
-              "read": 0.1,
-              "write": 2.5,
-            },
-          },
-        },
-      },
-    },
-    "anthropic": {
-      "name": "anthropic.sarsoo",
-      "package": "@opencode/ai/providers/anthropic-compatible",
-      "settings": {
-        "baseURL": "https://bifrost.lab.sarsoo.xyz/anthropic/v1",
-      },
-      "models": {
-        "claude-opus-5-5": {
-          "name": "Opus",
-          "cost": {
-            "input": 4,
-            "output": 20,
-            "cache": {
-              "read": 0.2,
-              "write": 5,
-            },
-          },
-        },
-        "claude-sonnet-5-5": {
-          "name": "Sonnet",
-          "cost": {
-            "input": 2.0,
-            "output": 10,
-            "cache": {
-              "read": 0.1,
-              "write": 2.5,
-            },
-          },
-        },
-        "claude-haiku-5-5": {
-          "name": "Haiku",
-          "cost": {
-            "input": 0.1,
-            "output": 0.5,
-            "cache": {
-              "read": 0.01,
-              "write": 0.125,
-            },
-          },
         },
       },
     },
   },
   // "lsp": true,
   "lsp": false,
+  "policies": [
+    { "effect": "deny", "action": "provider.use", "resource": "openai" },
+    { "effect": "deny", "action": "provider.use", "resource": "anthropic" },
+    { "effect": "deny", "action": "provider.use", "resource": "opencode" },
+  ],
   "permission": {
     "*": "ask",
     "read": "allow",
@@ -206,13 +121,13 @@
     "explore": {},
     "scout": {},
     "compaction": {
-      "model": "openai/tiny",
+      "model": "bifrost/tiny",
     },
     "title": {
-      "model": "openai/tiny",
+      "model": "bifrost/tiny",
     },
     "summary": {
-      "model": "openai/tiny",
+      "model": "bifrost/tiny",
     },
   },
   "mcp": {
@@ -236,10 +151,9 @@
     },
   },
   "share": "disabled",
-  "plugins": [
-    "{env:HOME}/.hindsight/coding-agents"
-  ],
+  "plugins": ["{env:HOME}/.hindsight/coding-agents"],
   "experimental": {
-    "mcp_apps": true
+    "mcp_apps": true,
+    "bifrost": true,
   },
 }
